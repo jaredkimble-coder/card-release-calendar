@@ -1,0 +1,94 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//RotoWire//Card Release Calendar//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:RotoWire Sports Card Release Calendar
+BEGIN:VEVENT
+UID:topps-hoops-basketball-hobby@rotowire-card-calendar
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:2026-27 Topps Hoops Basketball (Hobby)
+DESCRIPTION:Formats: Hobby.
+END:VEVENT
+BEGIN:VEVENT
+UID:topps-stadium-club-baseball-hobby@rotowire-card-calendar
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:2026 Topps Stadium Club Baseball (Hobby)
+DESCRIPTION:Formats: Hobby. https://www.topps.com/pages/topps-stadium-club-baseball
+END:VEVENT
+BEGIN:VEVENT
+UID:topps-official-team-sets-collector-kit@rotowire-card-calendar
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Topps Official Team Sets (Collector Kit)
+DESCRIPTION:Formats: Collector Kit.
+END:VEVENT
+BEGIN:VEVENT
+UID:bowman-draft-baseball-hobby@rotowire-card-calendar
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:2026 Bowman Draft Baseball (Hobby)
+DESCRIPTION:Formats: Hobby. https://www.topps.com/pages/bowman-draft-baseball
+END:VEVENT
+BEGIN:VEVENT
+UID:topps-black-and-white-baseball-eql@rotowire-card-calendar
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:2026 Topps Black and White Baseball (EQL)
+DESCRIPTION:Formats: EQL.
+END:VEVENT
+BEGIN:VEVENT
+UID:topps-chrome-football-mega@rotowire-card-calendar
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:2026 Topps Chrome Football (Mega)
+DESCRIPTION:Formats: Mega.
+END:VEVENT
+BEGIN:VEVENT
+UID:topps-hoops-basketball-mega-hanger@rotowire-card-calendar
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:2026-27 Topps Hoops Basketball (Mega\, Hanger)
+DESCRIPTION:Formats: Mega\, Hanger.
+END:VEVENT
+BEGIN:VEVENT
+UID:topps-finest-football-hobby@rotowire-card-calendar
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:2026 Topps Finest Football (Hobby)
+DESCRIPTION:Formats: Hobby.
+END:VEVENT
+BEGIN:VEVENT
+UID:topps-chrome-marvel-studios@rotowire-card-calendar
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Topps Chrome Marvel Studios (Hobby)
+DESCRIPTION:Formats: Hobby.
+END:VEVENT
+BEGIN:VEVENT
+UID:topps-mls-black-and-white-soccer-eql@rotowire-card-calendar
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Topps MLS Black and White Soccer (EQL)
+DESCRIPTION:Formats: EQL.
+END:VEVENT
+BEGIN:VEVENT
+UID:topps-composite-formula-1@rotowire-card-calendar
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Topps Composite Formula 1 (Hobby)
+DESCRIPTION:Formats: Hobby.
+END:VEVENT
+END:VCALENDAR
