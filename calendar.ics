@@ -197,7 +197,7 @@ DESCRIPTION:Formats: EQL. https://www.topps.com/release-calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-topps-stadium-club-football-hobby@rotowire-card-calendar
-DTSTAMP:20261211T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:2026 Topps Stadium Club Football (Hobby)
@@ -205,7 +205,7 @@ DESCRIPTION:Formats: Hobby.
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-topps-stadium-club-football-blaster@rotowire-card-calendar
-DTSTAMP:20261211T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:2026 Topps Stadium Club Football (Blaster)
