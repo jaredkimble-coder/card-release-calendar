@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:RotoWire Sports Card Release Calendar
 BEGIN:VEVENT
 UID:topps-hoops-basketball-hobby@rotowire-card-calendar
-DTSTAMP:20261211T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:2026-27 Topps Hoops Basketball (Hobby)
@@ -21,7 +21,7 @@ DESCRIPTION:Formats: Hobby Mega Box. https://www.paniniamerica.net/2026-panini-s
 END:VEVENT
 BEGIN:VEVENT
 UID:topps-stadium-club-baseball-hobby@rotowire-card-calendar
-DTSTAMP:20261211T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:2026 Topps Stadium Club Baseball (Hobby)
@@ -37,7 +37,7 @@ DESCRIPTION:Formats: Collector Kit.
 END:VEVENT
 BEGIN:VEVENT
 UID:bowman-draft-baseball-hobby@rotowire-card-calendar
-DTSTAMP:20261211T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:2026 Bowman Draft Baseball (Hobby)
@@ -77,7 +77,7 @@ DESCRIPTION:Formats: Hobby.
 END:VEVENT
 BEGIN:VEVENT
 UID:topps-hoops-basketball-mega-hanger@rotowire-card-calendar
-DTSTAMP:20261211T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:2026-27 Topps Hoops Basketball (Mega\, Hanger)
