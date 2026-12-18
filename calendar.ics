@@ -44,22 +44,6 @@ SUMMARY:2026 Bowman Draft Baseball (Hobby)
 DESCRIPTION:Formats: Hobby. https://www.topps.com/pages/bowman-draft-baseball
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-bowman-draft-baseball-hobby@rotowire-card-calendar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:2026 Bowman Draft Baseball
-DESCRIPTION:Formats: n/a. https://www.topps.com/release-calendar
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-panini-select-wnba-hobby@rotowire-card-calendar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:2026 Panini Select WNBA (Hobby)
-DESCRIPTION:Formats: Hobby. https://www.paniniamerica.net/2026-panini-select-wnba-trading-card-box-hobby.html
-END:VEVENT
-BEGIN:VEVENT
 UID:topps-black-and-white-baseball-eql@rotowire-card-calendar
 DTSTAMP:20261211T000000Z
 DTSTART;VALUE=DATE:20261216
@@ -140,6 +124,14 @@ SUMMARY:2026 Panini Immaculate Football (Hobby)
 DESCRIPTION:Formats: Hobby. https://www.paniniamerica.net/2026-panini-immaculate-football-trading-card-box-hobby.html
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-panini-select-wnba-hobby@rotowire-card-calendar
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:2026 Panini Select WNBA (Hobby)
+DESCRIPTION:Formats: Hobby. Date moved from 2026-12-16. https://www.paniniamerica.net/2026-panini-select-wnba-trading-card-box-hobby.html
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-topps-finest-football-hobby@rotowire-card-calendar
 DTSTAMP:20261216T000000Z
 DTSTART;VALUE=DATE:20261218
@@ -204,8 +196,16 @@ SUMMARY:2026 Topps Black and White Baseball (EQL)
 DESCRIPTION:Formats: EQL. https://www.topps.com/release-calendar
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-topps-black-and-white-baseball-hobby@rotowire-card-calendar
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:2026 Topps Black and White Baseball
+DESCRIPTION:Formats: n/a.
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-topps-stadium-club-football-hobby@rotowire-card-calendar
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:2026 Topps Stadium Club Football (Hobby)
@@ -213,7 +213,7 @@ DESCRIPTION:Formats: Hobby.
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-topps-stadium-club-football-blaster@rotowire-card-calendar
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:2026 Topps Stadium Club Football (Blaster)
@@ -234,6 +234,14 @@ DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:2026 Topps MLS Black and White Soccer (EQL)
 DESCRIPTION:Formats: EQL. https://www.topps.com/release-calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-topps-mls-black-and-white-soccer-hobby@rotowire-card-calendar
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:2026 Topps MLS Black and White Soccer
+DESCRIPTION:Formats: n/a.
 END:VEVENT
 BEGIN:VEVENT
 UID:topps-mls-black-and-white-soccer-eql@rotowire-card-calendar
@@ -372,6 +380,22 @@ SUMMARY:2027 Topps NBA x NFL Official Collectors Kit (Collector Kit)
 DESCRIPTION:Formats: Collector Kit.
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-topps-nba-x-nfl-official-collectors-kit-hobby@rotowire-card-calendar
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:2027 Topps NBA x NFL Official Collectors Kit
+DESCRIPTION:Formats: n/a.
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-panini-one-and-one-wnba-basketball-hobby@rotowire-card-calendar
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:2026 Panini One and One WNBA Basketball
+DESCRIPTION:Formats: n/a.
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-leaf-in-the-game-used-sports-hobby@rotowire-card-calendar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270108
@@ -386,6 +410,14 @@ DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:2027 Panini Prizm Cricket (Hobby)
 DESCRIPTION:Formats: Hobby.
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-bowman-draft-baseball-hobby@rotowire-card-calendar
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:2026 Bowman Draft Baseball (Hobby)
+DESCRIPTION:Formats: Hobby. Date moved from 2026-12-15. https://www.topps.com/release-calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-panini-sonic-the-hedgehog-hobby@rotowire-card-calendar
@@ -441,6 +473,30 @@ DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:2026 Topps Stadium Club Football Members Only
+DESCRIPTION:Formats: n/a.
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-bowman-draft-baseball-mega@rotowire-card-calendar
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:2026 Bowman Draft Baseball (Mega)
+DESCRIPTION:Formats: Mega.
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-panini-nil-university-of-michigan-hobby@rotowire-card-calendar
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:2026 Panini NIL University of Michigan
+DESCRIPTION:Formats: n/a.
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-panini-select-baseball-hobby@rotowire-card-calendar
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:2026 Panini Select Baseball
 DESCRIPTION:Formats: n/a.
 END:VEVENT
 BEGIN:VEVENT
