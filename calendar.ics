@@ -300,14 +300,6 @@ SUMMARY:2026 Leaf Spectacular Baseball (Hobby)
 DESCRIPTION:Formats: Hobby. Date moved from 2026-12-18.
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-panini-combat-anthology-hobby@rotowire-card-calendar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
-SUMMARY:2026 Panini Combat Anthology (Hobby)
-DESCRIPTION:Formats: Hobby. Date moved from 2026-12-23.
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-panini-prizm-football-hobby@rotowire-card-calendar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261230
@@ -322,6 +314,14 @@ DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:2026 Panini Three and Two Baseball
 DESCRIPTION:Formats: n/a.
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-topps-star-wars-masterwork-eql@rotowire-card-calendar
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:2026 Topps Star Wars Masterwork (EQL)
+DESCRIPTION:Formats: EQL.
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-topps-triumphant-tennis-hobby@rotowire-card-calendar
@@ -354,6 +354,22 @@ DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:2026 Panini Flawless World Cup Soccer (Hobby)
 DESCRIPTION:Formats: Hobby. Date moved from 2026-12-23.
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-topps-chrome-wwe-hobby@rotowire-card-calendar
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:2027 Topps Chrome WWE
+DESCRIPTION:Formats: n/a.
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-panini-combat-anthology-hobby@rotowire-card-calendar
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:2026 Panini Combat Anthology (Hobby)
+DESCRIPTION:Formats: Hobby. Date moved from 2026-12-30.
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-topps-museum-collection-wbc-baseball-hobby@rotowire-card-calendar
@@ -468,6 +484,14 @@ SUMMARY:2026 Bowman Draft Baseball (Hobby)
 DESCRIPTION:Formats: Hobby. Date moved from 2026-12-15. https://www.topps.com/pages/bowman-draft-baseball
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-panini-nil-university-of-michigan-hobby@rotowire-card-calendar
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:2026 Panini NIL University of Michigan
+DESCRIPTION:Formats: n/a. Date moved from 2027-01-20.
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-panini-sonic-the-hedgehog-hobby@rotowire-card-calendar
 DTSTAMP:20261211T000000Z
 DTSTART;VALUE=DATE:20270113
@@ -540,14 +564,6 @@ SUMMARY:2026 Bowman Draft Baseball (Mega)
 DESCRIPTION:Formats: Mega. https://www.topps.com/pages/bowman-draft-baseball
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-panini-nil-university-of-michigan-hobby@rotowire-card-calendar
-DTSTAMP:20261218T000000Z
-DTSTART;VALUE=DATE:20270120
-DTEND;VALUE=DATE:20270121
-SUMMARY:2026 Panini NIL University of Michigan
-DESCRIPTION:Formats: n/a.
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-panini-select-baseball-hobby@rotowire-card-calendar
 DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20270120
@@ -562,6 +578,22 @@ DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:2027 Leaf Metal Presidents' Day (Hobby)
 DESCRIPTION:Formats: Hobby.
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-panini-noir-football-hobby@rotowire-card-calendar
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:2026 Panini Noir Football (Hobby)
+DESCRIPTION:Formats: Hobby.
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-topps-stadium-club-baseball-members-only-members-only@rotowire-card-calendar
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:2026 Topps Stadium Club Baseball Members Only (Members Only)
+DESCRIPTION:Formats: Members Only.
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-27-panini-donruss-basketball-hobby@rotowire-card-calendar
@@ -620,11 +652,43 @@ SUMMARY:2027 Leaf American Tapestry (Hobby)
 DESCRIPTION:Formats: Hobby.
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-leaf-metal-sports-heroes-hobby@rotowire-card-calendar
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:2027 Leaf Metal Sports Heroes (Hobby)
+DESCRIPTION:Formats: Hobby.
+END:VEVENT
+BEGIN:VEVENT
 UID:leaf-spectacular-soccer-hobby@rotowire-card-calendar
 DTSTAMP:20261211T000000Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 SUMMARY:Leaf Spectacular Soccer (Hobby)
 DESCRIPTION:Formats: Hobby.
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-pulse-meridian-baseball-hobby-jumbo-mega-blaster-breaker-heat-seeker@rotowire-card-calendar
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:2026 Pulse Meridian Baseball (Hobby\, Jumbo\, Mega\, Blaster\, Breaker\, Heat Seeker)
+DESCRIPTION:Formats: Hobby\, Jumbo\, Mega\, Blaster\, Breaker\, Heat Seeker.
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-pulse-meridian-football-hobby-jumbo-mega-blaster-breaker@rotowire-card-calendar
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:2026 Pulse Meridian Football (Hobby\, Jumbo\, Mega\, Blaster\, Breaker)
+DESCRIPTION:Formats: Hobby\, Jumbo\, Mega\, Blaster\, Breaker.
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-27-pulse-meridian-basketball-hobby-jumbo-blaster-breaker-heat-seeker@rotowire-card-calendar
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:2026/27 Pulse Meridian Basketball (Hobby\, Jumbo\, Blaster\, Breaker\, Heat Seeker)
+DESCRIPTION:Formats: Hobby\, Jumbo\, Blaster\, Breaker\, Heat Seeker.
 END:VEVENT
 END:VCALENDAR
