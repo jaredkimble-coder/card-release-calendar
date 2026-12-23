@@ -229,7 +229,7 @@ DESCRIPTION:Formats: Hobby\, Jumbo\, Value Pack.
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-panini-mangaverse-football-hobby@rotowire-card-calendar
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:2026 Panini Mangaverse Football (Hobby)
@@ -269,7 +269,7 @@ DESCRIPTION:Formats: Blaster.
 END:VEVENT
 BEGIN:VEVENT
 UID:topps-chrome-marvel-studios@rotowire-card-calendar
-DTSTAMP:20261211T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Topps Chrome Marvel Studios (Hobby)
@@ -316,14 +316,6 @@ SUMMARY:Topps Composite Formula 1 (Hobby)
 DESCRIPTION:Formats: Hobby.
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-leaf-spectacular-baseball-hobby@rotowire-card-calendar
-DTSTAMP:20261221T000000Z
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
-SUMMARY:2026 Leaf Spectacular Baseball (Hobby)
-DESCRIPTION:Formats: Hobby. Date moved from 2026-12-18.
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-panini-prizm-football-hobby@rotowire-card-calendar
 DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20261230
@@ -364,14 +356,6 @@ SUMMARY:2026 Topps Triumphant Tennis (EQL)
 DESCRIPTION:Formats: EQL. https://www.topps.com/release-calendar
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-upper-deck-skybox-metal-universe-space-jam-30th-anniversary-hobby@rotowire-card-calendar
-DTSTAMP:20261211T000000Z
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
-SUMMARY:2026 Upper Deck Skybox Metal Universe Space Jam 30th Anniversary (Hobby)
-DESCRIPTION:Formats: Hobby.
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-panini-flawless-fifa-world-cup-soccer-hobby@rotowire-card-calendar
 DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20261231
@@ -394,6 +378,14 @@ DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:2027 Topps Chrome WWE
 DESCRIPTION:Formats: n/a. https://www.topps.com/release-calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-leaf-spectacular-baseball-hobby@rotowire-card-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:2026 Leaf Spectacular Baseball (Hobby)
+DESCRIPTION:Formats: Hobby. Date moved from 2026-12-30.
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-panini-combat-anthology-hobby@rotowire-card-calendar
@@ -708,6 +700,14 @@ SUMMARY:2026-27 Panini Donruss Elite Road to Women's World Cup Soccer (Hobby)
 DESCRIPTION:Formats: Hobby. Date moved from 2027-01-08.
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-upper-deck-skybox-metal-universe-space-jam-30th-anniversary-hobby@rotowire-card-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:2026 Upper Deck Skybox Metal Universe Space Jam 30th Anniversary (Hobby)
+DESCRIPTION:Formats: Hobby. Date moved from 2026-12-30.
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-27-upper-deck-o-pee-chee-hockey-hobby@rotowire-card-calendar
 DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270129
@@ -770,6 +770,14 @@ DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 SUMMARY:2027 Leaf Metal Sports Heroes (Exotic\, Hobby)
 DESCRIPTION:Formats: Exotic\, Hobby.
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-leaf-presidents-day-hobby@rotowire-card-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:2027 Leaf Presidents' Day (Hobby)
+DESCRIPTION:Formats: Hobby.
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-upper-deck-aew-skybox-metal-universe-hobby@rotowire-card-calendar
@@ -898,6 +906,14 @@ DTSTART;VALUE=DATE:20270528
 DTEND;VALUE=DATE:20270529
 SUMMARY:2026/27 Upper Deck Skybox E-X Hockey
 DESCRIPTION:Formats: n/a.
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-27-upper-deck-extended-series-hockey-hobby@rotowire-card-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270626
+SUMMARY:2026/27 Upper Deck Extended Series Hockey (Hobby)
+DESCRIPTION:Formats: Hobby.
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-27-upper-deck-parkhurst-hockey-hobby@rotowire-card-calendar
