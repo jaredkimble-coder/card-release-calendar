@@ -780,6 +780,22 @@ SUMMARY:2026 Leaf Spectacular Soccer
 DESCRIPTION:Formats: n/a.
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-leaf-metal-sports-heroes-hobby@rotowire-card-calendar
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:2027 Leaf Metal Sports Heroes (Hobby)
+DESCRIPTION:Formats: Hobby. Date moved from 2027-02-26.
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-leaf-metal-sports-heroes-exotic-hobby@rotowire-card-calendar
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:2027 Leaf Metal Sports Heroes (Exotic\, Hobby)
+DESCRIPTION:Formats: Exotic\, Hobby. Date moved from 2027-02-26.
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-27-upper-deck-series-2-hockey-hobby@rotowire-card-calendar
 DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270224
@@ -802,22 +818,6 @@ DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 SUMMARY:2027 Leaf American Tapestry (Hobby)
 DESCRIPTION:Formats: Hobby.
-END:VEVENT
-BEGIN:VEVENT
-UID:2027-leaf-metal-sports-heroes-hobby@rotowire-card-calendar
-DTSTAMP:20261220T000000Z
-DTSTART;VALUE=DATE:20270226
-DTEND;VALUE=DATE:20270227
-SUMMARY:2027 Leaf Metal Sports Heroes (Hobby)
-DESCRIPTION:Formats: Hobby.
-END:VEVENT
-BEGIN:VEVENT
-UID:2027-leaf-metal-sports-heroes-exotic-hobby@rotowire-card-calendar
-DTSTAMP:20261223T000000Z
-DTSTART;VALUE=DATE:20270226
-DTEND;VALUE=DATE:20270227
-SUMMARY:2027 Leaf Metal Sports Heroes (Exotic\, Hobby)
-DESCRIPTION:Formats: Exotic\, Hobby.
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-leaf-presidents-day-hobby@rotowire-card-calendar
