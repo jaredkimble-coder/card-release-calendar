@@ -300,6 +300,14 @@ SUMMARY:Topps MLS Black and White Soccer (EQL)
 DESCRIPTION:Formats: EQL.
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-panini-revolution-soccer-europe-edition-hobby-hobby@rotowire-card-calendar
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:2026 Panini Revolution Soccer Europe Edition Hobby (Hobby)
+DESCRIPTION:Formats: Hobby. https://www.paniniamerica.net
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-topps-composite-formula-1-hobby@rotowire-card-calendar
 DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20261229
@@ -340,6 +348,14 @@ SUMMARY:2026 Panini Prizm Football
 DESCRIPTION:Formats: n/a.
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-panini-prizm-football-hobby-hobby@rotowire-card-calendar
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:2026 Panini Prizm Football Hobby (Hobby)
+DESCRIPTION:Formats: Hobby. https://www.paniniamerica.net
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-panini-three-two-baseball-hobby@rotowire-card-calendar
 DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20261230
@@ -354,6 +370,14 @@ DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:2026 Panini Three and Two Baseball
 DESCRIPTION:Formats: n/a.
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-panini-three-and-two-baseball-hobby-hobby@rotowire-card-calendar
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:2026 Panini Three and Two Baseball Hobby (Hobby)
+DESCRIPTION:Formats: Hobby. https://www.paniniamerica.net
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-topps-star-wars-masterwork-eql@rotowire-card-calendar
@@ -378,6 +402,14 @@ DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:2026 Topps Triumphant Tennis (EQL)
 DESCRIPTION:Formats: EQL. https://www.topps.com/release-calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-panini-flawless-fifa-world-cup-2026-hobby-hobby@rotowire-card-calendar
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:2026 Panini Flawless FIFA World Cup 2026 Hobby (Hobby)
+DESCRIPTION:Formats: Hobby. https://www.paniniamerica.net
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-panini-flawless-fifa-world-cup-soccer-hobby@rotowire-card-calendar
