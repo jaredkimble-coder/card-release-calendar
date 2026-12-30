@@ -404,6 +404,14 @@ SUMMARY:2026 Topps Triumphant Tennis (EQL)
 DESCRIPTION:Formats: EQL. https://www.topps.com/release-calendar
 END:VEVENT
 BEGIN:VEVENT
+UID:2025-26-topps-true-bundesliga-soccer-hobby@rotowire-card-calendar
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:2025/26 Topps True Bundesliga Soccer (Hobby)
+DESCRIPTION:Formats: Hobby.
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-panini-flawless-fifa-world-cup-2026-hobby-hobby@rotowire-card-calendar
 DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20261231
@@ -458,6 +466,14 @@ DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:2026 Panini Combat Anthology (Hobby)
 DESCRIPTION:Formats: Hobby. Date moved from 2026-12-30.
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-topps-chrome-update-series-baseball-sapphire-edition-sapphire-edition@rotowire-card-calendar
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:2026 Topps Chrome Update Series Baseball Sapphire Edition (Sapphire Edition)
+DESCRIPTION:Formats: Sapphire Edition.
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-topps-museum-collection-wbc-baseball-hobby@rotowire-card-calendar
@@ -740,6 +756,14 @@ SUMMARY:2027 Leaf Metal Presidents' Day (Hobby)
 DESCRIPTION:Formats: Hobby.
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-topps-royalty-baseball-hobby@rotowire-card-calendar
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:2026 Topps Royalty Baseball (Hobby)
+DESCRIPTION:Formats: Hobby.
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-panini-noir-football-hobby@rotowire-card-calendar
 DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270127
@@ -778,6 +802,22 @@ DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:2026/27 Panini Donruss Elite Road To Women's World Cup Soccer (Hobby)
 DESCRIPTION:Formats: Hobby. Date moved from 2027-01-08.
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-onyx-vintage-collection-football-hobby-hobby-plus@rotowire-card-calendar
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:2026 Onyx Vintage Collection Football (Hobby\, Hobby Plus)
+DESCRIPTION:Formats: Hobby\, Hobby Plus.
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-topps-dynasty-formula-1-racing-hobby@rotowire-card-calendar
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:2026 Topps Dynasty Formula 1 Racing (Hobby)
+DESCRIPTION:Formats: Hobby.
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-upper-deck-skybox-metal-universe-space-jam-30th-anniversary-hobby@rotowire-card-calendar
